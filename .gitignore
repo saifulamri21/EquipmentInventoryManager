@@ -1,0 +1,60 @@
+# Binaries
+bin/
+obj/
+.vs/
+*.dll
+*.exe
+*.pdb
+
+# NuGet
+.nuget/
+*.nupkg
+*.snupkg
+packages/
+
+# Entity Framework
+*.db
+*.db-shm
+*.db-wal
+
+# VS Code
+.vscode/
+*.code-workspace
+
+# Rider
+.idea/
+*.sln.iml
+*.iws
+
+# JetBrains
+.localhistory/
+
+# User-specific files
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# Logs
+Logs/
+logs/
+*.log
+
+# OS
+Thumbs.db
+.DS_Store
+
+# IDE
+*.swp
+*.swo
+*~
+
+# Build output
+dist/
+build/
+publish/
+
+# Temporary files
+.temp/
+temp/
+tmp/

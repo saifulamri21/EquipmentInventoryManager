@@ -1,0 +1,32 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <IsTestProject>true</IsTestProject>
+    <RootNamespace>Puloks.EquipmentInventory.Tests</RootNamespace>
+    <AssemblyName>Puloks.EquipmentInventory.Tests</AssemblyName>
+    <Version>0.1.0</Version>
+    <Authors>Puloks</Authors>
+    <Company>Puloks</Company>
+    <Product>Equipment Inventory Manager</Product>
+    <Copyright>Copyright © 2026 Puloks</Copyright>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Microsoft.NET.Test.Sdk" Version="17.8.2" />
+    <PackageReference Include="xunit" Version="2.6.6" />
+    <PackageReference Include="xunit.runner.visualstudio" Version="2.5.4">
+      <IncludeAssets>runtime; build; native; contentfiles; analyzers; buildtransitive</IncludeAssets>
+      <PrivateAssets>all</PrivateAssets>
+    </PackageReference>
+    <PackageReference Include="Microsoft.EntityFrameworkCore.Sqlite" Version="8.0.0" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\EquipmentInventory.Core\EquipmentInventory.Core.csproj" />
+    <ProjectReference Include="..\EquipmentInventory.Data\EquipmentInventory.Data.csproj" />
+  </ItemGroup>
+
+</Project>

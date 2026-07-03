@@ -1,0 +1,14 @@
+# LICENSE
+
+All Rights Reserved
+
+Equipment Inventory Manager
+Copyright © 2026 Puloks
+
+This software and all associated documentation are proprietary and confidential. Unauthorized copying, distribution, or use of this software is prohibited.
+
+For licensing inquiries, please contact [SUPPORT_CONTACT_TO_BE_ADDED_BEFORE_RELEASE]
+
+---
+
+**Version**: 0.1.0

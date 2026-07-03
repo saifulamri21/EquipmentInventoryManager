@@ -1,0 +1,27 @@
+PLACEHOLDER_ICON
+
+This is a placeholder for the application icon (app.ico).
+
+To add a proper application icon:
+1. Create or obtain a 256x256 pixel PNG image
+2. Convert to ICO format using an icon converter tool
+3. Save as "app.ico" in the EquipmentInventory.App folder
+4. The application will automatically use this icon
+
+Icon requirements:
+- Format: ICO (Windows Icon)
+- Size: 256x256 pixels or larger
+- Color mode: RGBA (supports transparency)
+- Filename: app.ico
+
+Tools to create icons:
+- FastStone Photo Resizer (free)
+- GIMP (free, open-source)
+- Online converters (PNG to ICO)
+- Visual Studio Image Library
+
+The icon will appear:
+- In the Windows taskbar
+- In the Start menu
+- In the application window title bar
+- In file explorer when minimized

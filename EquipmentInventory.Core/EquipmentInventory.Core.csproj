@@ -1,0 +1,17 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <RootNamespace>Puloks.EquipmentInventory.Core</RootNamespace>
+    <AssemblyName>Puloks.EquipmentInventory.Core</AssemblyName>
+    <Version>0.1.0</Version>
+    <Authors>Puloks</Authors>
+    <Company>Puloks</Company>
+    <Product>Equipment Inventory Manager</Product>
+    <Description>Core business logic and entity models for Equipment Inventory Manager</Description>
+    <Copyright>Copyright © 2026 Puloks</Copyright>
+  </PropertyGroup>
+
+</Project>
